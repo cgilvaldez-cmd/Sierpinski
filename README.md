@@ -1,0 +1,2 @@
+# Sierpinski
+Triangulo de Sierpinski
